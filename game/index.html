@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunday League Chaos — Mudlarks FC vs The Pigeons</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #101c12; height: 100%;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: min(960px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; background: #2f7a33;
+    image-rendering: auto; cursor: crosshair;
+  }
+  #hint {
+    color: #cfe3c8; font-size: 12px; text-align: center; padding: 6px 8px 10px;
+    letter-spacing: .02em;
+  }
+  #hint b { color: #ffd23f; }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="640"></canvas>
+    <div id="hint"><b>WASD / Arrows</b> move &nbsp;·&nbsp; <b>Shift</b> sprint &nbsp;·&nbsp; <b>Space</b> shoot &nbsp;·&nbsp; <b>X / Click</b> pass &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>Enter</b> kick off</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
